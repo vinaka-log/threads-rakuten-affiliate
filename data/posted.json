@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T02:15:13+09:00",
+  "updated_at": "2026-11-29T04:27:26+09:00",
   "entries": [
     {
       "item_code": "netbaby:10018748",
@@ -26,6 +26,17 @@
       "posted_on": "2026-11-29",
       "threads_post_ids": [
         "17993051904094323"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:struggle-bath-cold",
+      "item_name": "価値投稿 struggle-bath-cold",
+      "kind": "value",
+      "slot": 8,
+      "posted_on": "2026-11-29",
+      "threads_post_ids": [
+        "17891312523486255"
       ],
       "reused": false
     },
