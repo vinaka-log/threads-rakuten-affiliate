@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T16:45:12+09:00",
+  "updated_at": "2026-11-29T18:42:41+09:00",
   "entries": [
     {
       "item_code": "netbaby:10018748",
@@ -65,6 +65,17 @@
       "posted_on": "2026-11-29",
       "threads_post_ids": [
         "18103130498408605"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:ogiri-chihiro-rain",
+      "item_name": "価値投稿 ogiri-chihiro-rain",
+      "kind": "ogiri",
+      "slot": 2,
+      "posted_on": "2026-11-29",
+      "threads_post_ids": [
+        "18104240336641922"
       ],
       "reused": false
     },
