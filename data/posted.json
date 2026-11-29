@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T05:46:35+09:00",
+  "updated_at": "2026-11-29T16:45:12+09:00",
   "entries": [
     {
       "item_code": "netbaby:10018748",
@@ -56,6 +56,17 @@
       "rank": 26,
       "pain_id": "stroller-gear",
       "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/mythik/cabinet/product01/litta/clips/1500-bc001aw1.jpg?_ex=400x400"
+    },
+    {
+      "item_code": "value:struggle-bath-cold",
+      "item_name": "価値投稿 struggle-bath-cold",
+      "kind": "value",
+      "slot": 1,
+      "posted_on": "2026-11-29",
+      "threads_post_ids": [
+        "18103130498408605"
+      ],
+      "reused": false
     },
     {
       "item_code": "high-high:10000421",
