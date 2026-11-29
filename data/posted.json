@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T00:55:21+09:00",
+  "updated_at": "2026-11-30T02:16:54+09:00",
   "entries": [
     {
       "item_code": "natural-living:10023536",
@@ -17,6 +17,17 @@
       "rank": 28,
       "pain_id": "stroller-rain",
       "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/natural-living/cabinet/spr/4/2/428214118355_4.jpg?_ex=400x400"
+    },
+    {
+      "item_code": "value:ogiri-majo-size",
+      "item_name": "価値投稿 ogiri-majo-size",
+      "kind": "ogiri",
+      "slot": 6,
+      "posted_on": "2026-11-30",
+      "threads_post_ids": [
+        "17977158342189412"
+      ],
+      "reused": false
     },
     {
       "item_code": "netbaby:10018748",
