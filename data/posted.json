@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T04:50:42+09:00",
+  "updated_at": "2026-11-30T06:11:09+09:00",
   "entries": [
     {
       "item_code": "natural-living:10023536",
@@ -39,6 +39,23 @@
         "18147608305608113"
       ],
       "reused": false
+    },
+    {
+      "item_code": "netbaby:10051424",
+      "item_name": "パンパース 肌へのいちばん オムツ パンツ(4袋入)【パンパース】",
+      "genre_id": "100533",
+      "genre_label": "キッズ・ベビー・マタニティ",
+      "slot": 9,
+      "posted_on": "2026-11-30",
+      "threads_post_ids": [
+        "17915526027583213",
+        "18110136049967854",
+        "18478921672138319"
+      ],
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00pzd4n.x8u2b60b.g00pzd4n.x8u2c327/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnetbaby%2F406536%2F&rafcid=wsc_i_ra_69a82a1e-78ce-480a-951c-bbb222e80ae5",
+      "rank": 4,
+      "pain_id": "diapers",
+      "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/netbaby/cabinet/536/406536.jpg?_ex=400x400"
     },
     {
       "item_code": "netbaby:10018748",
