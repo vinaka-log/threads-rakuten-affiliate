@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T06:46:18+09:00",
+  "updated_at": "2026-12-01T08:34:54+09:00",
   "entries": [
     {
       "item_code": "value:struggle-cart-baby",
@@ -37,6 +37,17 @@
       "posted_on": "2026-12-01",
       "threads_post_ids": [
         "18202078345391256"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:ask-1ac2447314",
+      "item_name": "価値投稿 ask-1ac2447314",
+      "kind": "ask-chitchat",
+      "slot": 7,
+      "posted_on": "2026-12-01",
+      "threads_post_ids": [
+        "18092718038276716"
       ],
       "reused": false
     },
