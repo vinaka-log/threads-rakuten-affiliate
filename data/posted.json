@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T06:11:09+09:00",
+  "updated_at": "2026-11-30T17:46:25+09:00",
   "entries": [
     {
       "item_code": "natural-living:10023536",
@@ -56,6 +56,17 @@
       "rank": 4,
       "pain_id": "diapers",
       "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/netbaby/cabinet/536/406536.jpg?_ex=400x400"
+    },
+    {
+      "item_code": "value:struggle-handprint-delay",
+      "item_name": "価値投稿 struggle-handprint-delay",
+      "kind": "value",
+      "slot": 1,
+      "posted_on": "2026-11-30",
+      "threads_post_ids": [
+        "18016084391994328"
+      ],
+      "reused": false
     },
     {
       "item_code": "netbaby:10018748",
