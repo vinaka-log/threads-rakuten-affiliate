@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T06:46:48+09:00",
+  "updated_at": "2026-12-02T08:19:08+09:00",
   "entries": [
     {
       "item_code": "value:struggle-point-baby",
@@ -31,6 +31,17 @@
       "posted_on": "2026-12-02",
       "threads_post_ids": [
         "18155396938554545"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:struggle-point-baby",
+      "item_name": "価値投稿 struggle-point-baby",
+      "kind": "value",
+      "slot": 4,
+      "posted_on": "2026-12-02",
+      "threads_post_ids": [
+        "17965483464000034"
       ],
       "reused": false
     },
