@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T12:36:35+09:00",
+  "updated_at": "2026-12-01T20:30:50+09:00",
   "entries": [
     {
       "item_code": "value:struggle-cart-baby",
@@ -78,6 +78,17 @@
       "rank": 19,
       "pain_id": "diapers",
       "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/netbaby/cabinet/312/402312.jpg?_ex=400x400"
+    },
+    {
+      "item_code": "value:ask-298cf56ec5",
+      "item_name": "価値投稿 ask-298cf56ec5",
+      "kind": "ask-chitchat",
+      "slot": 0,
+      "posted_on": "2026-12-01",
+      "threads_post_ids": [
+        "18419754268084544"
+      ],
+      "reused": false
     },
     {
       "item_code": "natural-living:10023536",
