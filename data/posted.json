@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T08:34:54+09:00",
+  "updated_at": "2026-12-01T09:50:17+09:00",
   "entries": [
     {
       "item_code": "value:struggle-cart-baby",
@@ -48,6 +48,17 @@
       "posted_on": "2026-12-01",
       "threads_post_ids": [
         "18092718038276716"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:struggle-cart-baby",
+      "item_name": "価値投稿 struggle-cart-baby",
+      "kind": "value",
+      "slot": 8,
+      "posted_on": "2026-12-01",
+      "threads_post_ids": [
+        "18065387444797195"
       ],
       "reused": false
     },
