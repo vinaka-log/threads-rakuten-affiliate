@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-02T20:37:18+09:00",
+  "updated_at": "2026-12-03T03:00:34+09:00",
   "entries": [
+    {
+      "item_code": "value:ask-c2386ddac5",
+      "item_name": "価値投稿 ask-c2386ddac5",
+      "kind": "ask-chitchat",
+      "slot": 0,
+      "posted_on": "2026-12-03",
+      "threads_post_ids": [
+        "17996918520116411"
+      ],
+      "reused": false
+    },
     {
       "item_code": "value:struggle-point-baby",
       "item_name": "価値投稿 struggle-point-baby",
