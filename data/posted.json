@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T12:44:57+09:00",
+  "updated_at": "2026-12-02T15:16:59+09:00",
   "entries": [
     {
       "item_code": "value:struggle-point-baby",
@@ -61,6 +61,17 @@
       "rank": 28,
       "pain_id": "baby-wipes",
       "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/pigeon-shop/cabinet/thumb/11827558/1039243.jpg?_ex=400x400"
+    },
+    {
+      "item_code": "value:ogiri-ponyo-bath",
+      "item_name": "価値投稿 ogiri-ponyo-bath",
+      "kind": "ogiri",
+      "slot": 6,
+      "posted_on": "2026-12-02",
+      "threads_post_ids": [
+        "18423248905082866"
+      ],
+      "reused": false
     },
     {
       "item_code": "value:struggle-cart-baby",
