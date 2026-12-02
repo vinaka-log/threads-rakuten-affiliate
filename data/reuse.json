@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T18:58:20+09:00",
+  "updated_at": "2026-12-03T06:46:31+09:00",
   "candidates": [
     {
       "value_id": "heavy-items",
@@ -299,17 +299,6 @@
       "threads_post_id": "18064620020495652"
     },
     {
-      "value_id": "struggle-delivery-baby",
-      "last_posted_on": "2026-11-19",
-      "reuse_count": 0,
-      "priority": 0,
-      "views": 0,
-      "likes": 0,
-      "replies": 0,
-      "source": "auto",
-      "threads_post_id": "18155000125552263"
-    },
-    {
       "value_id": "struggle-tiny-win-baby",
       "last_posted_on": "2026-11-20",
       "reuse_count": 0,
@@ -451,6 +440,17 @@
       "replies": 0,
       "source": "auto",
       "threads_post_id": "17963567454276882"
+    },
+    {
+      "value_id": "struggle-delivery-baby",
+      "last_posted_on": "2026-12-03",
+      "reuse_count": 0,
+      "priority": 0,
+      "views": 0,
+      "likes": 0,
+      "replies": 0,
+      "source": "auto",
+      "threads_post_id": "18122997178778214"
     }
   ]
 }
