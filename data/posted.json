@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T15:16:59+09:00",
+  "updated_at": "2026-12-02T17:10:33+09:00",
   "entries": [
     {
       "item_code": "value:struggle-point-baby",
@@ -70,6 +70,17 @@
       "posted_on": "2026-12-02",
       "threads_post_ids": [
         "18423248905082866"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:ask-5a4a4728c5",
+      "item_name": "価値投稿 ask-5a4a4728c5",
+      "kind": "ask-chitchat",
+      "slot": 7,
+      "posted_on": "2026-12-02",
+      "threads_post_ids": [
+        "17958238242039629"
       ],
       "reused": false
     },
