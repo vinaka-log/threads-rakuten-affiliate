@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T11:53:03+09:00",
+  "updated_at": "2026-12-03T13:27:24+09:00",
   "entries": [
     {
       "item_code": "value:ask-c2386ddac5",
@@ -42,6 +42,17 @@
       "posted_on": "2026-12-03",
       "threads_post_ids": [
         "17995775676116346"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:struggle-delivery-baby",
+      "item_name": "価値投稿 struggle-delivery-baby",
+      "kind": "value",
+      "slot": 4,
+      "posted_on": "2026-12-03",
+      "threads_post_ids": [
+        "18023222447958401"
       ],
       "reused": false
     },
