@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T00:40:08+09:00",
+  "updated_at": "2026-12-04T06:59:16+09:00",
   "entries": [
     {
       "item_code": "luckybabygoods:10000606",
@@ -17,6 +17,17 @@
       "rank": 13,
       "pain_id": "baby-carrier",
       "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/luckybabygoods/cabinet/07553776/10706284/imgrc0199898513.jpg?_ex=400x400"
+    },
+    {
+      "item_code": "value:ask-ec5704cc5f",
+      "item_name": "価値投稿 ask-ec5704cc5f",
+      "kind": "ask-chitchat",
+      "slot": 0,
+      "posted_on": "2026-12-04",
+      "threads_post_ids": [
+        "18097037609676144"
+      ],
+      "reused": false
     },
     {
       "item_code": "value:ask-c2386ddac5",
