@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T11:44:54+09:00",
+  "updated_at": "2026-12-04T13:40:59+09:00",
   "entries": [
     {
       "item_code": "luckybabygoods:10000606",
@@ -48,6 +48,17 @@
       "posted_on": "2026-12-04",
       "threads_post_ids": [
         "17982670274923100"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:ask-d9e760309a",
+      "item_name": "価値投稿 ask-d9e760309a",
+      "kind": "ask-chitchat",
+      "slot": 3,
+      "posted_on": "2026-12-04",
+      "threads_post_ids": [
+        "18140453809737707"
       ],
       "reused": false
     },
