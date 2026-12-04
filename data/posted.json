@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T05:13:38+09:00",
+  "updated_at": "2026-12-05T06:24:39+09:00",
   "entries": [
     {
       "item_code": "dotpps:10000024",
@@ -50,6 +50,23 @@
         "17881150554574016"
       ],
       "reused": false
+    },
+    {
+      "item_code": "konnybaby:10000037",
+      "item_name": "【クーポン利用で20%off〜】【楽天総合ランキング1位獲得】コニースタイ 送料無料 スタイ 可愛い 360 ローリング コニー Konny ベビーコーデ よだれかけ セット ベビースタイ 抱っこ紐 よだれカバー",
+      "genre_id": "100533",
+      "genre_label": "キッズ・ベビー・マタニティ",
+      "slot": 9,
+      "posted_on": "2026-12-05",
+      "threads_post_ids": [
+        "18009012762001571",
+        "18110786912369513",
+        "18064566731799610"
+      ],
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00tlamn.x8u2bc13.g00tlamn.x8u2cd7e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkonnybaby%2Fkonny-baby-bib%2F&rafcid=wsc_i_ra_69a82a1e-78ce-480a-951c-bbb222e80ae5",
+      "rank": 2,
+      "pain_id": "baby-carrier",
+      "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/konnybaby/cabinet/fw26/ko68/imgrc0122602126.jpg?_ex=400x400"
     },
     {
       "item_code": "luckybabygoods:10000606",
