@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T00:29:08+09:00",
+  "updated_at": "2026-12-05T02:32:01+09:00",
   "entries": [
     {
       "item_code": "dotpps:10000024",
@@ -17,6 +17,17 @@
       "rank": 4,
       "pain_id": "stroller-rain",
       "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/dotpps/cabinet/compass1740190580.jpg?_ex=400x400"
+    },
+    {
+      "item_code": "value:ogiri-tanuki-shelf",
+      "item_name": "価値投稿 ogiri-tanuki-shelf",
+      "kind": "ogiri",
+      "slot": 6,
+      "posted_on": "2026-12-05",
+      "threads_post_ids": [
+        "17994959915864751"
+      ],
+      "reused": false
     },
     {
       "item_code": "luckybabygoods:10000606",
