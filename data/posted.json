@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T06:59:16+09:00",
+  "updated_at": "2026-12-04T10:16:19+09:00",
   "entries": [
     {
       "item_code": "luckybabygoods:10000606",
@@ -26,6 +26,17 @@
       "posted_on": "2026-12-04",
       "threads_post_ids": [
         "18097037609676144"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:struggle-tiny-win-baby",
+      "item_name": "価値投稿 struggle-tiny-win-baby",
+      "kind": "value",
+      "slot": 1,
+      "posted_on": "2026-12-04",
+      "threads_post_ids": [
+        "17996454717117568"
       ],
       "reused": false
     },
