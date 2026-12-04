@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T14:39:18+09:00",
+  "updated_at": "2026-12-05T05:13:38+09:00",
   "candidates": [
     {
       "value_id": "heavy-items",
@@ -299,17 +299,6 @@
       "threads_post_id": "18064620020495652"
     },
     {
-      "value_id": "struggle-sunday-baby",
-      "last_posted_on": "2026-11-21",
-      "reuse_count": 0,
-      "priority": 0,
-      "views": 0,
-      "likes": 0,
-      "replies": 0,
-      "source": "auto",
-      "threads_post_id": "17930555121431705"
-    },
-    {
       "value_id": "struggle-night-diaper",
       "last_posted_on": "2026-11-22",
       "reuse_count": 0,
@@ -451,6 +440,17 @@
       "replies": 0,
       "source": "auto",
       "threads_post_id": "17934203397180411"
+    },
+    {
+      "value_id": "struggle-sunday-baby",
+      "last_posted_on": "2026-12-05",
+      "reuse_count": 0,
+      "priority": 0,
+      "views": 0,
+      "likes": 0,
+      "replies": 0,
+      "source": "auto",
+      "threads_post_id": "17881150554574016"
     }
   ]
 }
