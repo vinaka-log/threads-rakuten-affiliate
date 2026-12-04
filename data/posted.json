@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T10:16:19+09:00",
+  "updated_at": "2026-12-04T11:44:54+09:00",
   "entries": [
     {
       "item_code": "luckybabygoods:10000606",
@@ -37,6 +37,17 @@
       "posted_on": "2026-12-04",
       "threads_post_ids": [
         "17996454717117568"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:ogiri-ponyo-bath",
+      "item_name": "価値投稿 ogiri-ponyo-bath",
+      "kind": "ogiri",
+      "slot": 2,
+      "posted_on": "2026-12-04",
+      "threads_post_ids": [
+        "17982670274923100"
       ],
       "reused": false
     },
