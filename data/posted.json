@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T02:32:01+09:00",
+  "updated_at": "2026-12-05T04:21:53+09:00",
   "entries": [
     {
       "item_code": "dotpps:10000024",
@@ -26,6 +26,17 @@
       "posted_on": "2026-12-05",
       "threads_post_ids": [
         "17994959915864751"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:ask-3b3b3c7de6",
+      "item_name": "価値投稿 ask-3b3b3c7de6",
+      "kind": "ask-chitchat",
+      "slot": 7,
+      "posted_on": "2026-12-05",
+      "threads_post_ids": [
+        "18106399424359620"
       ],
       "reused": false
     },
