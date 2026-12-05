@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T17:08:17+09:00",
+  "updated_at": "2026-12-05T19:00:52+09:00",
   "entries": [
     {
       "item_code": "dotpps:10000024",
@@ -76,6 +76,17 @@
       "posted_on": "2026-12-05",
       "threads_post_ids": [
         "18079427042759839"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:ogiri-porco-cool",
+      "item_name": "価値投稿 ogiri-porco-cool",
+      "kind": "ogiri",
+      "slot": 2,
+      "posted_on": "2026-12-05",
+      "threads_post_ids": [
+        "18006105477029591"
       ],
       "reused": false
     },
