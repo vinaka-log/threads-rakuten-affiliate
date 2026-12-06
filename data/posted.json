@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T04:46:37+09:00",
+  "updated_at": "2026-12-07T06:07:58+09:00",
   "entries": [
     {
       "item_code": "auc-risecreation:10005310",
@@ -39,6 +39,23 @@
         "17969923587233033"
       ],
       "reused": false
+    },
+    {
+      "item_code": "lecdirect:10001750",
+      "item_name": "【ポイント10倍 12/1 0:00-12/11 1:59】 おしりふき まとめ買い 水99.9 厚手 水分たっぷり シート【送料無料】54枚×15個 計810枚【肌にやさしい】 おしり拭き お尻拭き お尻ふき 厚手 赤ちゃん おしりふき厚手 ベビー レック ダイレクト",
+      "genre_id": "100533",
+      "genre_label": "キッズ・ベビー・マタニティ",
+      "slot": 9,
+      "posted_on": "2026-12-07",
+      "threads_post_ids": [
+        "18133130882490474",
+        "18290001280306429",
+        "17921677914540047"
+      ],
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00pv4jn.x8u2bdd8.g00pv4jn.x8u2cea6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flecdirect%2Fe170_999atsu15p%2F&rafcid=wsc_i_ra_69a82a1e-78ce-480a-951c-bbb222e80ae5",
+      "rank": 30,
+      "pain_id": "baby-wipes",
+      "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/lecdirect/cabinet/img/e/e00975.jpg?_ex=400x400"
     },
     {
       "item_code": "cheermam:10001362",
