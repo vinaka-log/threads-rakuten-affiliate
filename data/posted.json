@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T02:32:57+09:00",
+  "updated_at": "2026-12-07T04:46:37+09:00",
   "entries": [
     {
       "item_code": "auc-risecreation:10005310",
@@ -26,6 +26,17 @@
       "posted_on": "2026-12-07",
       "threads_post_ids": [
         "17987323748905221"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:struggle-rain-stroller",
+      "item_name": "価値投稿 struggle-rain-stroller",
+      "kind": "value",
+      "slot": 8,
+      "posted_on": "2026-12-07",
+      "threads_post_ids": [
+        "17969923587233033"
       ],
       "reused": false
     },
