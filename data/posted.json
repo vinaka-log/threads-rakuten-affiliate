@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T18:44:07+09:00",
+  "updated_at": "2026-12-06T23:03:31+09:00",
   "entries": [
     {
       "item_code": "cheermam:10001362",
@@ -76,6 +76,17 @@
       "posted_on": "2026-12-06",
       "threads_post_ids": [
         "18392549122234565"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:struggle-night-diaper",
+      "item_name": "価値投稿 struggle-night-diaper",
+      "kind": "value",
+      "slot": 4,
+      "posted_on": "2026-12-06",
+      "threads_post_ids": [
+        "17922929784539726"
       ],
       "reused": false
     },
