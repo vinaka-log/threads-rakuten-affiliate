@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T01:01:10+09:00",
+  "updated_at": "2026-12-07T02:32:57+09:00",
   "entries": [
     {
       "item_code": "auc-risecreation:10005310",
@@ -17,6 +17,17 @@
       "rank": 8,
       "pain_id": "stroller-gear",
       "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-risecreation/cabinet/product/top/r0688_01a.jpg?_ex=400x400"
+    },
+    {
+      "item_code": "value:ogiri-chihiro-rain",
+      "item_name": "価値投稿 ogiri-chihiro-rain",
+      "kind": "ogiri",
+      "slot": 6,
+      "posted_on": "2026-12-07",
+      "threads_post_ids": [
+        "17987323748905221"
+      ],
+      "reused": false
     },
     {
       "item_code": "cheermam:10001362",
