@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T06:07:58+09:00",
+  "updated_at": "2026-12-07T13:00:47+09:00",
   "entries": [
     {
       "item_code": "auc-risecreation:10005310",
@@ -56,6 +56,17 @@
       "rank": 30,
       "pain_id": "baby-wipes",
       "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/lecdirect/cabinet/img/e/e00975.jpg?_ex=400x400"
+    },
+    {
+      "item_code": "value:ask-dbf31caf0f",
+      "item_name": "価値投稿 ask-dbf31caf0f",
+      "kind": "ask-chitchat",
+      "slot": 0,
+      "posted_on": "2026-12-07",
+      "threads_post_ids": [
+        "18123510221070861"
+      ],
+      "reused": false
     },
     {
       "item_code": "cheermam:10001362",
