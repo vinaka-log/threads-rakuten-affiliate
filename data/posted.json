@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T19:51:05+09:00",
+  "updated_at": "2026-12-07T22:58:51+09:00",
   "entries": [
     {
       "item_code": "auc-risecreation:10005310",
@@ -87,6 +87,17 @@
       "posted_on": "2026-12-07",
       "threads_post_ids": [
         "18150507838583699"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:ask-9ee695abf9",
+      "item_name": "価値投稿 ask-9ee695abf9",
+      "kind": "ask-chitchat",
+      "slot": 3,
+      "posted_on": "2026-12-07",
+      "threads_post_ids": [
+        "18069759194795491"
       ],
       "reused": false
     },
