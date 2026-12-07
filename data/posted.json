@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T17:40:33+09:00",
+  "updated_at": "2026-12-07T19:51:05+09:00",
   "entries": [
     {
       "item_code": "auc-risecreation:10005310",
@@ -76,6 +76,17 @@
       "posted_on": "2026-12-07",
       "threads_post_ids": [
         "18156535975558746"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:ogiri-tanuki-shelf",
+      "item_name": "価値投稿 ogiri-tanuki-shelf",
+      "kind": "ogiri",
+      "slot": 2,
+      "posted_on": "2026-12-07",
+      "threads_post_ids": [
+        "18150507838583699"
       ],
       "reused": false
     },
