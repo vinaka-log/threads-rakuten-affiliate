@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T01:04:15+09:00",
+  "updated_at": "2026-12-09T06:00:02+09:00",
   "entries": [
     {
       "item_code": "value:struggle-size-up",
@@ -9,6 +9,17 @@
       "posted_on": "2026-12-09",
       "threads_post_ids": [
         "18110459267635797"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:ogiri-totoro-sleep",
+      "item_name": "価値投稿 ogiri-totoro-sleep",
+      "kind": "ogiri",
+      "slot": 6,
+      "posted_on": "2026-12-09",
+      "threads_post_ids": [
+        "18653600659051642"
       ],
       "reused": false
     },
