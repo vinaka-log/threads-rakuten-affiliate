@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T06:00:02+09:00",
+  "updated_at": "2026-12-09T07:01:31+09:00",
   "entries": [
     {
       "item_code": "value:struggle-size-up",
@@ -20,6 +20,17 @@
       "posted_on": "2026-12-09",
       "threads_post_ids": [
         "18653600659051642"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:ask-f1cbf442f9",
+      "item_name": "価値投稿 ask-f1cbf442f9",
+      "kind": "ask-chitchat",
+      "slot": 7,
+      "posted_on": "2026-12-09",
+      "threads_post_ids": [
+        "18113631218363484"
       ],
       "reused": false
     },
