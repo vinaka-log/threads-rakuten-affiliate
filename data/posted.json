@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T07:01:31+09:00",
+  "updated_at": "2026-12-09T07:57:20+09:00",
   "entries": [
     {
       "item_code": "value:struggle-size-up",
@@ -31,6 +31,17 @@
       "posted_on": "2026-12-09",
       "threads_post_ids": [
         "18113631218363484"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:struggle-size-up",
+      "item_name": "価値投稿 struggle-size-up",
+      "kind": "value",
+      "slot": 8,
+      "posted_on": "2026-12-09",
+      "threads_post_ids": [
+        "18109496548990235"
       ],
       "reused": false
     },
