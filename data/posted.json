@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-08T23:46:12+09:00",
+  "updated_at": "2026-12-09T01:04:15+09:00",
   "entries": [
+    {
+      "item_code": "value:struggle-size-up",
+      "item_name": "価値投稿 struggle-size-up",
+      "kind": "value",
+      "slot": 4,
+      "posted_on": "2026-12-09",
+      "threads_post_ids": [
+        "18110459267635797"
+      ],
+      "reused": false
+    },
     {
       "item_code": "value:struggle-both-hands",
       "item_name": "価値投稿 struggle-both-hands",
