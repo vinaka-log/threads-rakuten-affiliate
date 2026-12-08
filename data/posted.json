@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T21:41:00+09:00",
+  "updated_at": "2026-12-08T23:46:12+09:00",
   "entries": [
     {
       "item_code": "value:struggle-both-hands",
@@ -98,6 +98,17 @@
       "posted_on": "2026-12-08",
       "threads_post_ids": [
         "17915332611568406"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:ask-b83a7811e1",
+      "item_name": "価値投稿 ask-b83a7811e1",
+      "kind": "ask-chitchat",
+      "slot": 3,
+      "posted_on": "2026-12-08",
+      "threads_post_ids": [
+        "17921325060545542"
       ],
       "reused": false
     },
