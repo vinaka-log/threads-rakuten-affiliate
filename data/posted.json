@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T11:49:35+09:00",
+  "updated_at": "2026-12-08T17:01:29+09:00",
   "entries": [
     {
       "item_code": "value:struggle-both-hands",
@@ -67,6 +67,17 @@
       "rank": 22,
       "pain_id": "diapers",
       "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/netbaby/cabinet/698/404698.jpg?_ex=400x400"
+    },
+    {
+      "item_code": "value:ask-8b1d278ea4",
+      "item_name": "価値投稿 ask-8b1d278ea4",
+      "kind": "ask-chitchat",
+      "slot": 0,
+      "posted_on": "2026-12-08",
+      "threads_post_ids": [
+        "18119753345159493"
+      ],
+      "reused": false
     },
     {
       "item_code": "auc-risecreation:10005310",
