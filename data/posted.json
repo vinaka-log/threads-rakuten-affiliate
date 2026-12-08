@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T20:03:35+09:00",
+  "updated_at": "2026-12-08T21:41:00+09:00",
   "entries": [
     {
       "item_code": "value:struggle-both-hands",
@@ -87,6 +87,17 @@
       "posted_on": "2026-12-08",
       "threads_post_ids": [
         "17916741906584669"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:ogiri-karigurashi-tiny",
+      "item_name": "価値投稿 ogiri-karigurashi-tiny",
+      "kind": "ogiri",
+      "slot": 2,
+      "posted_on": "2026-12-08",
+      "threads_post_ids": [
+        "17915332611568406"
       ],
       "reused": false
     },
