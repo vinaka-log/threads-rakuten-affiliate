@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T17:01:29+09:00",
+  "updated_at": "2026-12-08T20:03:35+09:00",
   "entries": [
     {
       "item_code": "value:struggle-both-hands",
@@ -76,6 +76,17 @@
       "posted_on": "2026-12-08",
       "threads_post_ids": [
         "18119753345159493"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:struggle-both-hands",
+      "item_name": "価値投稿 struggle-both-hands",
+      "kind": "value",
+      "slot": 1,
+      "posted_on": "2026-12-08",
+      "threads_post_ids": [
+        "17916741906584669"
       ],
       "reused": false
     },
