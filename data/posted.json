@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T06:53:07+09:00",
+  "updated_at": "2026-12-10T08:46:13+09:00",
   "entries": [
     {
       "item_code": "value:struggle-clothes-floor",
@@ -28,6 +28,17 @@
       "rank": 22,
       "pain_id": "stroller-rain",
       "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/estyler/cabinet/products/cybex/cb-mlo-86056417_2.jpg?_ex=400x400"
+    },
+    {
+      "item_code": "value:ogiri-majo-size",
+      "item_name": "価値投稿 ogiri-majo-size",
+      "kind": "ogiri",
+      "slot": 6,
+      "posted_on": "2026-12-10",
+      "threads_post_ids": [
+        "17994028641094827"
+      ],
+      "reused": false
     },
     {
       "item_code": "value:struggle-size-up",
