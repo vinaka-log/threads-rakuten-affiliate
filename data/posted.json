@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-09T23:01:48+09:00",
+  "updated_at": "2026-12-10T03:34:08+09:00",
   "entries": [
+    {
+      "item_code": "value:struggle-clothes-floor",
+      "item_name": "価値投稿 struggle-clothes-floor",
+      "kind": "value",
+      "slot": 4,
+      "posted_on": "2026-12-10",
+      "threads_post_ids": [
+        "18061841171807249"
+      ],
+      "reused": false
+    },
     {
       "item_code": "value:struggle-size-up",
       "item_name": "価値投稿 struggle-size-up",
