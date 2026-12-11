@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T08:39:19+09:00",
+  "updated_at": "2026-12-11T11:09:16+09:00",
   "entries": [
     {
       "item_code": "value:ogiri-totoro-sleep",
@@ -50,6 +50,17 @@
       "rank": 16,
       "pain_id": "diapers",
       "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/kurashikenkou/cabinet/jisyakura2/1925663_.jpg?_ex=400x400"
+    },
+    {
+      "item_code": "value:ogiri-howl-calc",
+      "item_name": "価値投稿 ogiri-howl-calc",
+      "kind": "ogiri",
+      "slot": 6,
+      "posted_on": "2026-12-11",
+      "threads_post_ids": [
+        "18348331699275536"
+      ],
+      "reused": false
     },
     {
       "item_code": "value:struggle-clothes-floor",
