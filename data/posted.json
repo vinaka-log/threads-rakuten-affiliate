@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T11:09:16+09:00",
+  "updated_at": "2026-12-11T14:08:45+09:00",
   "entries": [
     {
       "item_code": "value:ogiri-totoro-sleep",
@@ -59,6 +59,17 @@
       "posted_on": "2026-12-11",
       "threads_post_ids": [
         "18348331699275536"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:struggle-wipes-bag",
+      "item_name": "価値投稿 struggle-wipes-bag",
+      "kind": "value",
+      "slot": 8,
+      "posted_on": "2026-12-11",
+      "threads_post_ids": [
+        "18131240435480837"
       ],
       "reused": false
     },
