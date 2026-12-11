@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-11T20:55:32+09:00",
+  "updated_at": "2026-12-12T00:28:23+09:00",
   "entries": [
+    {
+      "item_code": "value:struggle-sleep-long",
+      "item_name": "価値投稿 struggle-sleep-long",
+      "kind": "value",
+      "slot": 1,
+      "posted_on": "2026-12-12",
+      "threads_post_ids": [
+        "18132333082859472"
+      ],
+      "reused": false
+    },
     {
       "item_code": "value:ogiri-totoro-sleep",
       "item_name": "価値投稿 ogiri-totoro-sleep",
