@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T23:56:46+09:00",
+  "updated_at": "2026-12-13T05:16:10+09:00",
   "candidates": [
     {
       "value_id": "heavy-items",
@@ -299,17 +299,6 @@
       "threads_post_id": "18064620020495652"
     },
     {
-      "value_id": "struggle-bath-cold",
-      "last_posted_on": "2026-11-29",
-      "reuse_count": 0,
-      "priority": 0,
-      "views": 0,
-      "likes": 0,
-      "replies": 0,
-      "source": "auto",
-      "threads_post_id": "17991626759880299"
-    },
-    {
       "value_id": "struggle-handprint-delay",
       "last_posted_on": "2026-11-30",
       "reuse_count": 0,
@@ -451,6 +440,17 @@
       "replies": 0,
       "source": "auto",
       "threads_post_id": "18047521202652654"
+    },
+    {
+      "value_id": "struggle-bath-cold",
+      "last_posted_on": "2026-12-13",
+      "reuse_count": 0,
+      "priority": 0,
+      "views": 0,
+      "likes": 0,
+      "replies": 0,
+      "source": "auto",
+      "threads_post_id": "18005485413013173"
     }
   ]
 }
