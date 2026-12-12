@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T10:59:16+09:00",
+  "updated_at": "2026-12-12T12:38:11+09:00",
   "entries": [
     {
       "item_code": "value:struggle-sleep-long",
@@ -59,6 +59,17 @@
       "posted_on": "2026-12-12",
       "threads_post_ids": [
         "18118492886130248"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:ask-7db129ff84",
+      "item_name": "価値投稿 ask-7db129ff84",
+      "kind": "ask-chitchat",
+      "slot": 7,
+      "posted_on": "2026-12-12",
+      "threads_post_ids": [
+        "17916372600667254"
       ],
       "reused": false
     },
