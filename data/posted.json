@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T12:44:55+09:00",
+  "updated_at": "2026-12-13T18:54:32+09:00",
   "entries": [
     {
       "item_code": "value:ogiri-howl-calc",
@@ -53,6 +53,17 @@
       "posted_on": "2026-12-13",
       "threads_post_ids": [
         "18029832347937747"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:ask-efee0d6806",
+      "item_name": "価値投稿 ask-efee0d6806",
+      "kind": "ask-chitchat",
+      "slot": 0,
+      "posted_on": "2026-12-13",
+      "threads_post_ids": [
+        "18022045463745234"
       ],
       "reused": false
     },
