@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-13T22:39:31+09:00",
+  "updated_at": "2026-12-14T00:19:58+09:00",
   "entries": [
+    {
+      "item_code": "value:ogiri-ponyo-bath",
+      "item_name": "価値投稿 ogiri-ponyo-bath",
+      "kind": "ogiri",
+      "slot": 2,
+      "posted_on": "2026-12-14",
+      "threads_post_ids": [
+        "18144259246556882"
+      ],
+      "reused": false
+    },
     {
       "item_code": "value:ogiri-howl-calc",
       "item_name": "価値投稿 ogiri-howl-calc",
