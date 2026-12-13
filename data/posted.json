@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T00:19:58+09:00",
+  "updated_at": "2026-12-14T03:12:05+09:00",
   "entries": [
     {
       "item_code": "value:ogiri-ponyo-bath",
@@ -9,6 +9,17 @@
       "posted_on": "2026-12-14",
       "threads_post_ids": [
         "18144259246556882"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:ask-7e6c7e6fdd",
+      "item_name": "価値投稿 ask-7e6c7e6fdd",
+      "kind": "ask-chitchat",
+      "slot": 3,
+      "posted_on": "2026-12-14",
+      "threads_post_ids": [
+        "17942911668406526"
       ],
       "reused": false
     },
