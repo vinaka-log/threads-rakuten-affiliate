@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T05:16:10+09:00",
+  "updated_at": "2026-12-13T09:43:12+09:00",
   "entries": [
     {
       "item_code": "value:ogiri-howl-calc",
@@ -20,6 +20,17 @@
       "posted_on": "2026-12-13",
       "threads_post_ids": [
         "18005485413013173"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:ogiri-porco-cool",
+      "item_name": "価値投稿 ogiri-porco-cool",
+      "kind": "ogiri",
+      "slot": 6,
+      "posted_on": "2026-12-13",
+      "threads_post_ids": [
+        "17937184155423526"
       ],
       "reused": false
     },
