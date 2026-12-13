@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T11:11:28+09:00",
+  "updated_at": "2026-12-13T12:44:55+09:00",
   "entries": [
     {
       "item_code": "value:ogiri-howl-calc",
@@ -42,6 +42,17 @@
       "posted_on": "2026-12-13",
       "threads_post_ids": [
         "18195365479425417"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:struggle-bath-cold",
+      "item_name": "価値投稿 struggle-bath-cold",
+      "kind": "value",
+      "slot": 8,
+      "posted_on": "2026-12-13",
+      "threads_post_ids": [
+        "18029832347937747"
       ],
       "reused": false
     },
