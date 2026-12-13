@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T04:37:09+09:00",
+  "updated_at": "2026-12-14T07:23:53+09:00",
   "entries": [
     {
       "item_code": "value:ogiri-ponyo-bath",
@@ -33,6 +33,23 @@
         "18008445249009192"
       ],
       "reused": false
+    },
+    {
+      "item_code": "petitbelly:10000967",
+      "item_name": "伸縮ゴム構造で荷物もレジカゴもずり落ちない ベビーカーの収納を大容量にする 日本製 【特許取得済み】 　ベビーカーハンモックシート深型 買い物かご ベビーカーアンダーバッグ バギーバッグ 収納バッグ ストローラー マザーズバッグ 撥水 ファムベリー bchs bpw",
+      "genre_id": "200833",
+      "genre_label": "ベビーカー",
+      "slot": 5,
+      "posted_on": "2026-12-14",
+      "threads_post_ids": [
+        "17939945511414174",
+        "18147976591523127",
+        "18224434399356492"
+      ],
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00q8ion.x8u2b690.g00q8ion.x8u2c4dc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpetitbelly%2Fbchs-2%2F&rafcid=wsc_i_ra_69a82a1e-78ce-480a-951c-bbb222e80ae5",
+      "rank": 11,
+      "pain_id": "stroller-gear",
+      "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/petitbelly/cabinet/bchs/bchs-cart1-2025.jpg?_ex=400x400"
     },
     {
       "item_code": "value:ogiri-howl-calc",
