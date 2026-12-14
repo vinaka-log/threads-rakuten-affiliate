@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-14T23:36:39+09:00",
+  "updated_at": "2026-12-15T01:41:39+09:00",
   "entries": [
+    {
+      "item_code": "value:ogiri-porco-cool",
+      "item_name": "価値投稿 ogiri-porco-cool",
+      "kind": "ogiri",
+      "slot": 2,
+      "posted_on": "2026-12-15",
+      "threads_post_ids": [
+        "17868148914693634"
+      ],
+      "reused": false
+    },
     {
       "item_code": "value:ogiri-ponyo-bath",
       "item_name": "価値投稿 ogiri-ponyo-bath",
