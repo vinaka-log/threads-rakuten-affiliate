@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T11:06:34+09:00",
+  "updated_at": "2026-12-14T12:04:26+09:00",
   "entries": [
     {
       "item_code": "value:ogiri-ponyo-bath",
@@ -70,6 +70,17 @@
       "posted_on": "2026-12-14",
       "threads_post_ids": [
         "17921369328260050"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:struggle-handprint-delay",
+      "item_name": "価値投稿 struggle-handprint-delay",
+      "kind": "value",
+      "slot": 8,
+      "posted_on": "2026-12-14",
+      "threads_post_ids": [
+        "18362503453168524"
       ],
       "reused": false
     },
