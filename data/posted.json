@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T06:49:21+09:00",
+  "updated_at": "2026-12-15T14:51:33+09:00",
   "entries": [
     {
       "item_code": "value:ogiri-porco-cool",
@@ -31,6 +31,17 @@
       "posted_on": "2026-12-15",
       "threads_post_ids": [
         "18045405182842783"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:ogiri-tanuki-shelf",
+      "item_name": "価値投稿 ogiri-tanuki-shelf",
+      "kind": "ogiri",
+      "slot": 6,
+      "posted_on": "2026-12-15",
+      "threads_post_ids": [
+        "18192737956416678"
       ],
       "reused": false
     },
