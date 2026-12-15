@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T04:41:57+09:00",
+  "updated_at": "2026-12-16T06:02:26+09:00",
   "entries": [
     {
       "item_code": "value:struggle-point-baby",
@@ -9,6 +9,17 @@
       "posted_on": "2026-12-16",
       "threads_post_ids": [
         "17920372554553052"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:ogiri-nausicaa-wind",
+      "item_name": "価値投稿 ogiri-nausicaa-wind",
+      "kind": "ogiri",
+      "slot": 2,
+      "posted_on": "2026-12-16",
+      "threads_post_ids": [
+        "17897458314485066"
       ],
       "reused": false
     },
