@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T11:43:01+09:00",
+  "updated_at": "2026-12-16T12:59:39+09:00",
   "entries": [
     {
       "item_code": "value:struggle-point-baby",
@@ -50,6 +50,17 @@
       "rank": 18,
       "pain_id": "baby-pillow",
       "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/baby-alice/cabinet/perso_tumb_new.jpg?_ex=400x400"
+    },
+    {
+      "item_code": "value:ogiri-karigurashi-tiny",
+      "item_name": "価値投稿 ogiri-karigurashi-tiny",
+      "kind": "ogiri",
+      "slot": 6,
+      "posted_on": "2026-12-16",
+      "threads_post_ids": [
+        "18173448997487516"
+      ],
+      "reused": false
     },
     {
       "item_code": "value:ogiri-porco-cool",
