@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T02:32:55+09:00",
+  "updated_at": "2026-12-18T03:14:30+09:00",
   "entries": [
     {
       "item_code": "value:ogiri-chihiro-night",
@@ -22,6 +22,23 @@
         "18035406479868565"
       ],
       "reused": false
+    },
+    {
+      "item_code": "justrich:10001304",
+      "item_name": "【ポケット付★簡単脱着】抱っこ紐 ケープ 防寒ケープ 冬 ベビーカー ブランケット 赤ちゃん 防風 ポンチョ 5way フード取り外し可能 撥水 ギフト 出産祝い ふわふわ 裏ボア ブランケット フットマフ 抱っこ紐カバー ハグウォーマー ギフトラッピング可",
+      "genre_id": "200833",
+      "genre_label": "ベビーカー",
+      "slot": 9,
+      "posted_on": "2026-12-18",
+      "threads_post_ids": [
+        "18240045961324362",
+        "18172951468470571",
+        "18085620386546253"
+      ],
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5638c733.256324fb.5638c734.800ee69d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjustrich%2Fhugwarmer%2F&rafcid=wsc_i_ra_69a82a1e-78ce-480a-951c-bbb222e80ae5",
+      "rank": 2,
+      "pain_id": "stroller-gear",
+      "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/justrich/cabinet/10140448/hug_warmer_top_1013.jpg?_ex=400x400"
     },
     {
       "item_code": "value:struggle-delivery-baby",
