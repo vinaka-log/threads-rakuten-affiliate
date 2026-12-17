@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T19:17:46+09:00",
+  "updated_at": "2026-12-17T20:20:04+09:00",
   "entries": [
     {
       "item_code": "value:struggle-delivery-baby",
@@ -81,6 +81,17 @@
       "posted_on": "2026-12-17",
       "threads_post_ids": [
         "18135920657496891"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:struggle-delivery-baby",
+      "item_name": "価値投稿 struggle-delivery-baby",
+      "kind": "value",
+      "slot": 4,
+      "posted_on": "2026-12-17",
+      "threads_post_ids": [
+        "18164234716519821"
       ],
       "reused": false
     },
