@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:57:42+09:00",
+  "updated_at": "2026-12-17T19:17:46+09:00",
   "entries": [
     {
       "item_code": "value:struggle-delivery-baby",
@@ -70,6 +70,17 @@
       "posted_on": "2026-12-17",
       "threads_post_ids": [
         "17888484825522792"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:ask-44859896c1",
+      "item_name": "価値投稿 ask-44859896c1",
+      "kind": "ask-chitchat",
+      "slot": 3,
+      "posted_on": "2026-12-17",
+      "threads_post_ids": [
+        "18135920657496891"
       ],
       "reused": false
     },
