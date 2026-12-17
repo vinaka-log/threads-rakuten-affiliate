@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-17T22:53:22+09:00",
+  "updated_at": "2026-12-18T00:29:24+09:00",
   "entries": [
+    {
+      "item_code": "value:ogiri-chihiro-night",
+      "item_name": "価値投稿 ogiri-chihiro-night",
+      "kind": "ogiri",
+      "slot": 6,
+      "posted_on": "2026-12-18",
+      "threads_post_ids": [
+        "18158515129551755"
+      ],
+      "reused": false
+    },
     {
       "item_code": "value:struggle-delivery-baby",
       "item_name": "価値投稿 struggle-delivery-baby",
