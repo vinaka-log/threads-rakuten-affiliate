@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T15:15:15+09:00",
+  "updated_at": "2026-12-17T16:57:42+09:00",
   "entries": [
     {
       "item_code": "value:struggle-delivery-baby",
@@ -59,6 +59,17 @@
       "posted_on": "2026-12-17",
       "threads_post_ids": [
         "18135034852859754"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:ogiri-tanuki-shelf",
+      "item_name": "価値投稿 ogiri-tanuki-shelf",
+      "kind": "ogiri",
+      "slot": 2,
+      "posted_on": "2026-12-17",
+      "threads_post_ids": [
+        "17888484825522792"
       ],
       "reused": false
     },
