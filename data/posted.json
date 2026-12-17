@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T20:20:04+09:00",
+  "updated_at": "2026-12-17T22:53:22+09:00",
   "entries": [
     {
       "item_code": "value:struggle-delivery-baby",
@@ -94,6 +94,23 @@
         "18164234716519821"
       ],
       "reused": false
+    },
+    {
+      "item_code": "plussmile:10000168",
+      "item_name": "【楽天1位】 【雑誌掲載】 ベビーカー 防寒 手袋 ベビーカー手袋 ベビーカー用手袋 カート 防水 防寒対策 ハンドマフ ミトン フリース グローブ 防寒グッズ ハンドカバー ウォームマフ ハンドウォーマー 片手 暖かい 温かい あたたかい ファスナー ボタン",
+      "genre_id": "200833",
+      "genre_label": "ベビーカー",
+      "slot": 5,
+      "posted_on": "2026-12-17",
+      "threads_post_ids": [
+        "18150789310584491",
+        "18111139394201009",
+        "17905155579611300"
+      ],
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00tgehn.x8u2b0e8.g00tgehn.x8u2c9f3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fplussmile%2Furs316%2F&rafcid=wsc_i_ra_69a82a1e-78ce-480a-951c-bbb222e80ae5",
+      "rank": 29,
+      "pain_id": "stroller-gear",
+      "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/plussmile/cabinet/biiino/item/main-image-7/20261216124534_1.jpg?_ex=400x400"
     },
     {
       "item_code": "value:struggle-point-baby",
