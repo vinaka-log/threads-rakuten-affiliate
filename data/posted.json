@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T03:14:30+09:00",
+  "updated_at": "2026-12-18T10:57:33+09:00",
   "entries": [
     {
       "item_code": "value:ogiri-chihiro-night",
@@ -39,6 +39,17 @@
       "rank": 2,
       "pain_id": "stroller-gear",
       "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/justrich/cabinet/10140448/hug_warmer_top_1013.jpg?_ex=400x400"
+    },
+    {
+      "item_code": "value:ask-8db73a5406",
+      "item_name": "価値投稿 ask-8db73a5406",
+      "kind": "ask-chitchat",
+      "slot": 0,
+      "posted_on": "2026-12-18",
+      "threads_post_ids": [
+        "18122030102116159"
+      ],
+      "reused": false
     },
     {
       "item_code": "value:struggle-delivery-baby",
