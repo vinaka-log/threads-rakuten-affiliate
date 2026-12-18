@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T00:29:09+09:00",
+  "updated_at": "2026-12-19T01:27:10+09:00",
   "entries": [
     {
       "item_code": "value:ogiri-totoro-sleep",
@@ -9,6 +9,17 @@
       "posted_on": "2026-12-19",
       "threads_post_ids": [
         "17917131153575771"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:ask-d2605760e9",
+      "item_name": "価値投稿 ask-d2605760e9",
+      "kind": "ask-chitchat",
+      "slot": 7,
+      "posted_on": "2026-12-19",
+      "threads_post_ids": [
+        "17928111906220464"
       ],
       "reused": false
     },
