@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T19:52:28+09:00",
+  "updated_at": "2026-12-18T22:30:10+09:00",
   "entries": [
     {
       "item_code": "value:ogiri-chihiro-night",
@@ -83,6 +83,23 @@
         "18458123035121561"
       ],
       "reused": false
+    },
+    {
+      "item_code": "kaitekistore:10000972",
+      "item_name": "【LINE限定1,000円OFFクーポン】【楽天78冠】【1年保証】【保育士監修】ベビー枕 赤ちゃん枕 新生児〜24ヶ月 モロー反射対策 寝返り防止 向き癖防止 絶壁防止 5方向高さ調整 洗える ベビークッション ベッドインベッド　出産祝い 横向き ギフト GU MODE gumode",
+      "genre_id": "200822",
+      "genre_label": "ベビー用寝具・ベッド",
+      "slot": 5,
+      "posted_on": "2026-12-18",
+      "threads_post_ids": [
+        "17928187779529270",
+        "18108011153377788",
+        "18122021102107089"
+      ],
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00tzytn.x8u2bff3.g00tzytn.x8u2ccbf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkaitekistore%2Faf01%2F&rafcid=wsc_i_ra_69a82a1e-78ce-480a-951c-bbb222e80ae5",
+      "rank": 30,
+      "pain_id": "baby-pillow",
+      "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/kaitekistore/cabinet/13193751/af.jpg?_ex=400x400"
     },
     {
       "item_code": "value:struggle-delivery-baby",
