@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-18T22:30:10+09:00",
+  "updated_at": "2026-12-19T00:29:09+09:00",
   "entries": [
+    {
+      "item_code": "value:ogiri-totoro-sleep",
+      "item_name": "価値投稿 ogiri-totoro-sleep",
+      "kind": "ogiri",
+      "slot": 6,
+      "posted_on": "2026-12-19",
+      "threads_post_ids": [
+        "17917131153575771"
+      ],
+      "reused": false
+    },
     {
       "item_code": "value:ogiri-chihiro-night",
       "item_name": "価値投稿 ogiri-chihiro-night",
