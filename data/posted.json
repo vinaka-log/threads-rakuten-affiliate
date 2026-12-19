@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T02:16:15+09:00",
+  "updated_at": "2026-12-19T14:30:27+09:00",
   "entries": [
     {
       "item_code": "value:ogiri-totoro-sleep",
@@ -31,6 +31,17 @@
       "posted_on": "2026-12-19",
       "threads_post_ids": [
         "18151859206568798"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:struggle-sunday-baby",
+      "item_name": "価値投稿 struggle-sunday-baby",
+      "kind": "value",
+      "slot": 1,
+      "posted_on": "2026-12-19",
+      "threads_post_ids": [
+        "18480154129142561"
       ],
       "reused": false
     },
