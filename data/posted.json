@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-19T23:48:24+09:00",
+  "updated_at": "2026-12-20T01:25:15+09:00",
   "entries": [
+    {
+      "item_code": "value:struggle-night-diaper",
+      "item_name": "価値投稿 struggle-night-diaper",
+      "kind": "value",
+      "slot": 8,
+      "posted_on": "2026-12-20",
+      "threads_post_ids": [
+        "18099916379700918"
+      ],
+      "reused": false
+    },
     {
       "item_code": "value:ogiri-totoro-sleep",
       "item_name": "価値投稿 ogiri-totoro-sleep",
