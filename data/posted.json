@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T02:29:27+09:00",
+  "updated_at": "2026-12-20T14:24:39+09:00",
   "entries": [
     {
       "item_code": "value:struggle-night-diaper",
@@ -28,6 +28,17 @@
       "rank": 2,
       "pain_id": "diapers",
       "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/netbaby/cabinet/758/404758.jpg?_ex=400x400"
+    },
+    {
+      "item_code": "value:struggle-night-diaper",
+      "item_name": "価値投稿 struggle-night-diaper",
+      "kind": "value",
+      "slot": 1,
+      "posted_on": "2026-12-20",
+      "threads_post_ids": [
+        "18158445844556466"
+      ],
+      "reused": false
     },
     {
       "item_code": "value:ogiri-totoro-sleep",
