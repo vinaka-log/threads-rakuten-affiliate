@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T01:25:06+09:00",
+  "updated_at": "2026-12-22T03:21:32+09:00",
   "entries": [
     {
       "item_code": "baby-alice:10006664",
@@ -17,6 +17,17 @@
       "rank": 5,
       "pain_id": "baby-pillow",
       "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/baby-alice/cabinet/esmeralda/slide/slide-thumb-2026.jpg?_ex=400x400"
+    },
+    {
+      "item_code": "value:ogiri-ponyo-bath",
+      "item_name": "価値投稿 ogiri-ponyo-bath",
+      "kind": "ogiri",
+      "slot": 6,
+      "posted_on": "2026-12-22",
+      "threads_post_ids": [
+        "18117200549240248"
+      ],
+      "reused": false
     },
     {
       "item_code": "value:ask-f41afcd2b7",
