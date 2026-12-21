@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T20:00:41+09:00",
+  "updated_at": "2026-12-21T21:27:42+09:00",
   "entries": [
     {
       "item_code": "value:ask-f41afcd2b7",
@@ -70,6 +70,17 @@
       "posted_on": "2026-12-21",
       "threads_post_ids": [
         "18142865947718440"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:struggle-rain-stroller",
+      "item_name": "価値投稿 struggle-rain-stroller",
+      "kind": "value",
+      "slot": 4,
+      "posted_on": "2026-12-21",
+      "threads_post_ids": [
+        "18108631160655781"
       ],
       "reused": false
     },
