@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T02:38:21+09:00",
+  "updated_at": "2026-12-21T14:57:44+09:00",
   "entries": [
     {
       "item_code": "value:ask-f41afcd2b7",
@@ -39,6 +39,17 @@
       "rank": 2,
       "pain_id": "baby-pillow",
       "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/sanho-store/cabinet/cart/giopillow_cart.jpg?_ex=400x400"
+    },
+    {
+      "item_code": "value:struggle-rain-stroller",
+      "item_name": "価値投稿 struggle-rain-stroller",
+      "kind": "value",
+      "slot": 1,
+      "posted_on": "2026-12-21",
+      "threads_post_ids": [
+        "18152343997570535"
+      ],
+      "reused": false
     },
     {
       "item_code": "value:struggle-night-diaper",
