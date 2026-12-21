@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T05:42:14+09:00",
+  "updated_at": "2026-12-22T06:30:17+09:00",
   "entries": [
     {
       "item_code": "baby-alice:10006664",
@@ -39,6 +39,23 @@
         "17988245928212045"
       ],
       "reused": false
+    },
+    {
+      "item_code": "babycareshop:10000000",
+      "item_name": "【大感謝祭 最大20%OFFクーポン】★楽天1位 90冠★おしりふき 80枚×12パック 厚手で水分たっぷりのおしりふき 厚手 おしりふき 大判 厚手 手口ふき ウェットティッシュ 新生児 おしりふき 水99.9 おしりふき ふた付き タオル並み【Bc Babycare】",
+      "genre_id": "100533",
+      "genre_label": "キッズ・ベビー・マタニティ",
+      "slot": 9,
+      "posted_on": "2026-12-22",
+      "threads_post_ids": [
+        "18111131765341694",
+        "18119506625622775",
+        "17903796648396806"
+      ],
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00ujcfn.x8u2b29d.g00ujcfn.x8u2ca08/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbabycareshop%2Fbc20230001%2F&rafcid=wsc_i_ra_69a82a1e-78ce-480a-951c-bbb222e80ae5",
+      "rank": 23,
+      "pain_id": "baby-wipes",
+      "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/babycareshop/cabinet/item/babywipes/imgrc0118558245.jpg?_ex=400x400"
     },
     {
       "item_code": "value:ask-f41afcd2b7",
