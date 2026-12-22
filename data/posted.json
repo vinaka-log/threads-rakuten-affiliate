@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T03:38:56+09:00",
+  "updated_at": "2026-12-23T04:50:54+09:00",
   "entries": [
     {
       "item_code": "value:ogiri-porco-cool",
@@ -22,6 +22,23 @@
         "18122228654179584"
       ],
       "reused": false
+    },
+    {
+      "item_code": "realize-store2020:10000009",
+      "item_name": "【ポイント5倍+LINE友だち登録で最大700円OFF!!】25日23:59まで★ママリ口コミ大賞2027他多数受賞★＼楽天1位／【公式】POMULU ポムル 赤ちゃん 抱っこ スリング 抱っこ紐 ヒップシート バッグ ベビースリング ショルダーバッグ ウエストポーチ 2WAY 男性 斜め 腰 子供",
+      "genre_id": "100533",
+      "genre_label": "キッズ・ベビー・マタニティ",
+      "slot": 9,
+      "posted_on": "2026-12-23",
+      "threads_post_ids": [
+        "18059839532819744",
+        "18156954901519272",
+        "18394043896227083"
+      ],
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00u2zcn.x8u2b1cd.g00u2zcn.x8u2c0e8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frealize-store2020%2Fpomulu%2F&rafcid=wsc_i_ra_69a82a1e-78ce-480a-951c-bbb222e80ae5",
+      "rank": 23,
+      "pain_id": "baby-carrier",
+      "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/realize-store2020/cabinet/09961721/11270334/11367924/if.jpg?_ex=400x400"
     },
     {
       "item_code": "baby-alice:10006664",
