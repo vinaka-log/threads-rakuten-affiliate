@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T21:17:50+09:00",
+  "updated_at": "2026-12-23T03:38:56+09:00",
   "candidates": [
     {
       "value_id": "heavy-items",
@@ -299,17 +299,6 @@
       "threads_post_id": "18064620020495652"
     },
     {
-      "value_id": "struggle-size-up",
-      "last_posted_on": "2026-12-09",
-      "reuse_count": 0,
-      "priority": 0,
-      "views": 0,
-      "likes": 0,
-      "replies": 0,
-      "source": "auto",
-      "threads_post_id": "18121481102015526"
-    },
-    {
       "value_id": "struggle-clothes-floor",
       "last_posted_on": "2026-12-10",
       "reuse_count": 0,
@@ -451,6 +440,17 @@
       "replies": 0,
       "source": "auto",
       "threads_post_id": "18156038218546750"
+    },
+    {
+      "value_id": "struggle-size-up",
+      "last_posted_on": "2026-12-23",
+      "reuse_count": 0,
+      "priority": 0,
+      "views": 0,
+      "likes": 0,
+      "replies": 0,
+      "source": "auto",
+      "threads_post_id": "18122228654179584"
     }
   ]
 }
