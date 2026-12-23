@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:09:12+09:00",
+  "updated_at": "2026-12-23T19:39:21+09:00",
   "entries": [
     {
       "item_code": "value:ogiri-porco-cool",
@@ -70,6 +70,17 @@
       "posted_on": "2026-12-23",
       "threads_post_ids": [
         "18104080496663772"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:ask-8fb394ccde",
+      "item_name": "価値投稿 ask-8fb394ccde",
+      "kind": "ask-chitchat",
+      "slot": 3,
+      "posted_on": "2026-12-23",
+      "threads_post_ids": [
+        "18114721196206860"
       ],
       "reused": false
     },
