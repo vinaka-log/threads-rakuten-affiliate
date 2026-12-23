@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-23T23:29:23+09:00",
+  "updated_at": "2026-12-24T01:05:46+09:00",
   "entries": [
+    {
+      "item_code": "value:ogiri-nausicaa-wind",
+      "item_name": "価値投稿 ogiri-nausicaa-wind",
+      "kind": "ogiri",
+      "slot": 6,
+      "posted_on": "2026-12-24",
+      "threads_post_ids": [
+        "18650596561006760"
+      ],
+      "reused": false
+    },
     {
       "item_code": "value:ogiri-porco-cool",
       "item_name": "価値投稿 ogiri-porco-cool",
