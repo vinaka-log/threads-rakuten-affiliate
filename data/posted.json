@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T02:29:46+09:00",
+  "updated_at": "2026-12-24T03:34:11+09:00",
   "entries": [
     {
       "item_code": "value:ogiri-nausicaa-wind",
@@ -20,6 +20,17 @@
       "posted_on": "2026-12-24",
       "threads_post_ids": [
         "17915933475397904"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:struggle-clothes-floor",
+      "item_name": "価値投稿 struggle-clothes-floor",
+      "kind": "value",
+      "slot": 8,
+      "posted_on": "2026-12-24",
+      "threads_post_ids": [
+        "18105828104387501"
       ],
       "reused": false
     },
