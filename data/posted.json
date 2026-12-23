@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T12:07:00+09:00",
+  "updated_at": "2026-12-23T15:20:11+09:00",
   "entries": [
     {
       "item_code": "value:ogiri-porco-cool",
@@ -48,6 +48,17 @@
       "posted_on": "2026-12-23",
       "threads_post_ids": [
         "18112686266222300"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:struggle-size-up",
+      "item_name": "価値投稿 struggle-size-up",
+      "kind": "value",
+      "slot": 1,
+      "posted_on": "2026-12-23",
+      "threads_post_ids": [
+        "18139947616674812"
       ],
       "reused": false
     },
