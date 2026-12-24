@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T15:28:50+09:00",
+  "updated_at": "2026-12-24T17:07:10+09:00",
   "entries": [
     {
       "item_code": "value:ogiri-nausicaa-wind",
@@ -70,6 +70,17 @@
       "posted_on": "2026-12-24",
       "threads_post_ids": [
         "18115161515241868"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:ogiri-ponyo-bath",
+      "item_name": "価値投稿 ogiri-ponyo-bath",
+      "kind": "ogiri",
+      "slot": 2,
+      "posted_on": "2026-12-24",
+      "threads_post_ids": [
+        "18173567110481274"
       ],
       "reused": false
     },
