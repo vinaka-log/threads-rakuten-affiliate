@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T02:24:26+09:00",
+  "updated_at": "2026-12-25T03:12:38+09:00",
   "entries": [
     {
       "item_code": "value:ogiri-tanuki-shelf",
@@ -20,6 +20,17 @@
       "posted_on": "2026-12-25",
       "threads_post_ids": [
         "18054079508831614"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:struggle-wipes-bag",
+      "item_name": "価値投稿 struggle-wipes-bag",
+      "kind": "value",
+      "slot": 8,
+      "posted_on": "2026-12-25",
+      "threads_post_ids": [
+        "18122807918084820"
       ],
       "reused": false
     },
