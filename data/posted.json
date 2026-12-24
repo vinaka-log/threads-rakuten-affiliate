@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T17:07:10+09:00",
+  "updated_at": "2026-12-24T19:47:47+09:00",
   "entries": [
     {
       "item_code": "value:ogiri-nausicaa-wind",
@@ -81,6 +81,17 @@
       "posted_on": "2026-12-24",
       "threads_post_ids": [
         "18173567110481274"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:ask-030e538430",
+      "item_name": "価値投稿 ask-030e538430",
+      "kind": "ask-chitchat",
+      "slot": 3,
+      "posted_on": "2026-12-24",
+      "threads_post_ids": [
+        "18110893160564943"
       ],
       "reused": false
     },
