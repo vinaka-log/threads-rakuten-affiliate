@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T01:04:47+09:00",
+  "updated_at": "2026-12-26T02:18:53+09:00",
   "entries": [
     {
       "item_code": "value:ogiri-karigurashi-tiny",
@@ -9,6 +9,17 @@
       "posted_on": "2026-12-26",
       "threads_post_ids": [
         "18141018016663047"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:ask-cac003b8dd",
+      "item_name": "価値投稿 ask-cac003b8dd",
+      "kind": "ask-chitchat",
+      "slot": 7,
+      "posted_on": "2026-12-26",
+      "threads_post_ids": [
+        "18123332081082553"
       ],
       "reused": false
     },
