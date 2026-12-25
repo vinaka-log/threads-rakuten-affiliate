@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T17:26:01+09:00",
+  "updated_at": "2026-12-25T19:56:48+09:00",
   "entries": [
     {
       "item_code": "value:ogiri-tanuki-shelf",
@@ -81,6 +81,17 @@
       "posted_on": "2026-12-25",
       "threads_post_ids": [
         "17920058865566320"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:ask-d7f558ed9e",
+      "item_name": "価値投稿 ask-d7f558ed9e",
+      "kind": "ask-chitchat",
+      "slot": 3,
+      "posted_on": "2026-12-25",
+      "threads_post_ids": [
+        "18120726767027189"
       ],
       "reused": false
     },
