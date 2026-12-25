@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T03:13:30+09:00",
+  "updated_at": "2026-12-26T04:14:03+09:00",
   "entries": [
     {
       "item_code": "value:ogiri-karigurashi-tiny",
@@ -33,6 +33,23 @@
         "18119592851624971"
       ],
       "reused": false
+    },
+    {
+      "item_code": "slotre:10000343",
+      "item_name": "ブランケットクリップ ベビーカー ブランケット 2個セット ホルダー フック マグネット タオルケット 便利グッズ おしゃれ 可愛い 寒さ 対策 落ちない 赤ちゃん ベビー ギフト プレゼント Hugmuu ハグムー",
+      "genre_id": "200833",
+      "genre_label": "ベビーカー",
+      "slot": 9,
+      "posted_on": "2026-12-26",
+      "threads_post_ids": [
+        "18661878559009680",
+        "17954766039367758",
+        "18122989811157883"
+      ],
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00t237n.x8u2b278.g00t237n.x8u2c39b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fslotre%2F10000223%2F&rafcid=wsc_i_ra_69a82a1e-78ce-480a-951c-bbb222e80ae5",
+      "rank": 22,
+      "pain_id": "stroller-gear",
+      "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/slotre/cabinet/11790707/main_251021.jpg?_ex=400x400"
     },
     {
       "item_code": "value:ogiri-tanuki-shelf",
