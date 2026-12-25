@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T04:26:08+09:00",
+  "updated_at": "2026-12-25T11:54:25+09:00",
   "entries": [
     {
       "item_code": "value:ogiri-tanuki-shelf",
@@ -50,6 +50,17 @@
       "rank": 22,
       "pain_id": "stroller-rain",
       "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/natural-living/cabinet/spr/6/9/691208308145_3.jpg?_ex=400x400"
+    },
+    {
+      "item_code": "value:ask-5910c08d2e",
+      "item_name": "価値投稿 ask-5910c08d2e",
+      "kind": "ask-chitchat",
+      "slot": 0,
+      "posted_on": "2026-12-25",
+      "threads_post_ids": [
+        "18039684143884472"
+      ],
+      "reused": false
     },
     {
       "item_code": "value:ogiri-nausicaa-wind",
