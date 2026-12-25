@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-25T23:23:46+09:00",
+  "updated_at": "2026-12-26T01:04:47+09:00",
   "entries": [
+    {
+      "item_code": "value:ogiri-karigurashi-tiny",
+      "item_name": "価値投稿 ogiri-karigurashi-tiny",
+      "kind": "ogiri",
+      "slot": 6,
+      "posted_on": "2026-12-26",
+      "threads_post_ids": [
+        "18141018016663047"
+      ],
+      "reused": false
+    },
     {
       "item_code": "value:ogiri-tanuki-shelf",
       "item_name": "価値投稿 ogiri-tanuki-shelf",
