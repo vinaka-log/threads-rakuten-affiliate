@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-26T22:52:52+09:00",
+  "updated_at": "2026-12-27T00:24:37+09:00",
   "entries": [
+    {
+      "item_code": "value:ogiri-chihiro-rain",
+      "item_name": "価値投稿 ogiri-chihiro-rain",
+      "kind": "ogiri",
+      "slot": 6,
+      "posted_on": "2026-12-27",
+      "threads_post_ids": [
+        "18143465887649901"
+      ],
+      "reused": false
+    },
     {
       "item_code": "value:ogiri-karigurashi-tiny",
       "item_name": "価値投稿 ogiri-karigurashi-tiny",
