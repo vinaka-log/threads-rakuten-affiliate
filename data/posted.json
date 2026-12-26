@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T00:24:37+09:00",
+  "updated_at": "2026-12-27T01:36:02+09:00",
   "entries": [
     {
       "item_code": "value:ogiri-chihiro-rain",
@@ -9,6 +9,17 @@
       "posted_on": "2026-12-27",
       "threads_post_ids": [
         "18143465887649901"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:ask-d6461ffedb",
+      "item_name": "価値投稿 ask-d6461ffedb",
+      "kind": "ask-chitchat",
+      "slot": 7,
+      "posted_on": "2026-12-27",
+      "threads_post_ids": [
+        "18214571062371543"
       ],
       "reused": false
     },
