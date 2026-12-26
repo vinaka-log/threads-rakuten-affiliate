@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T17:00:30+09:00",
+  "updated_at": "2026-12-26T20:21:20+09:00",
   "entries": [
     {
       "item_code": "value:ogiri-karigurashi-tiny",
@@ -70,6 +70,17 @@
       "posted_on": "2026-12-26",
       "threads_post_ids": [
         "18089542652721281"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:struggle-sleep-long",
+      "item_name": "価値投稿 struggle-sleep-long",
+      "kind": "value",
+      "slot": 4,
+      "posted_on": "2026-12-26",
+      "threads_post_ids": [
+        "17952722346072097"
       ],
       "reused": false
     },
