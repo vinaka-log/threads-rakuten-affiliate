@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T02:02:57+09:00",
+  "updated_at": "2026-12-28T02:42:44+09:00",
   "entries": [
     {
       "item_code": "value:ogiri-chihiro-night",
@@ -20,6 +20,17 @@
       "posted_on": "2026-12-28",
       "threads_post_ids": [
         "18106816748544728"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:struggle-handprint-delay",
+      "item_name": "価値投稿 struggle-handprint-delay",
+      "kind": "value",
+      "slot": 8,
+      "posted_on": "2026-12-28",
+      "threads_post_ids": [
+        "18663887641044859"
       ],
       "reused": false
     },

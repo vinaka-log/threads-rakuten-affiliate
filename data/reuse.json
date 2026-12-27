@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T20:30:28+09:00",
+  "updated_at": "2026-12-28T02:42:44+09:00",
   "candidates": [
     {
       "value_id": "heavy-items",
@@ -299,17 +299,6 @@
       "threads_post_id": "18064620020495652"
     },
     {
-      "value_id": "struggle-handprint-delay",
-      "last_posted_on": "2026-12-14",
-      "reuse_count": 0,
-      "priority": 0,
-      "views": 0,
-      "likes": 0,
-      "replies": 0,
-      "source": "auto",
-      "threads_post_id": "17912822550333376"
-    },
-    {
       "value_id": "struggle-cart-baby",
       "last_posted_on": "2026-12-15",
       "reuse_count": 0,
@@ -451,6 +440,17 @@
       "replies": 0,
       "source": "auto",
       "threads_post_id": "17995752059919419"
+    },
+    {
+      "value_id": "struggle-handprint-delay",
+      "last_posted_on": "2026-12-28",
+      "reuse_count": 0,
+      "priority": 0,
+      "views": 0,
+      "likes": 0,
+      "replies": 0,
+      "source": "auto",
+      "threads_post_id": "18663887641044859"
     }
   ]
 }
