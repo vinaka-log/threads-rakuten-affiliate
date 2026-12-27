@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T11:17:05+09:00",
+  "updated_at": "2026-12-27T15:08:58+09:00",
   "entries": [
     {
       "item_code": "value:ogiri-chihiro-rain",
@@ -42,6 +42,17 @@
       "posted_on": "2026-12-27",
       "threads_post_ids": [
         "18181400671454460"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:struggle-bath-cold",
+      "item_name": "価値投稿 struggle-bath-cold",
+      "kind": "value",
+      "slot": 1,
+      "posted_on": "2026-12-27",
+      "threads_post_ids": [
+        "18136700371696604"
       ],
       "reused": false
     },
