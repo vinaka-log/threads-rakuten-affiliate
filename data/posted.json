@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T15:08:58+09:00",
+  "updated_at": "2026-12-27T17:01:23+09:00",
   "entries": [
     {
       "item_code": "value:ogiri-chihiro-rain",
@@ -53,6 +53,17 @@
       "posted_on": "2026-12-27",
       "threads_post_ids": [
         "18136700371696604"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:ogiri-tanuki-shelf",
+      "item_name": "価値投稿 ogiri-tanuki-shelf",
+      "kind": "ogiri",
+      "slot": 2,
+      "posted_on": "2026-12-27",
+      "threads_post_ids": [
+        "18117594398266442"
       ],
       "reused": false
     },
