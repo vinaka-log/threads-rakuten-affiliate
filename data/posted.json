@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T03:23:06+09:00",
+  "updated_at": "2026-12-28T11:41:19+09:00",
   "entries": [
     {
       "item_code": "value:ogiri-chihiro-night",
@@ -50,6 +50,17 @@
       "rank": 13,
       "pain_id": "baby-pillow",
       "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/baby-alice/cabinet/imgrc0112936784.jpg?_ex=400x400"
+    },
+    {
+      "item_code": "value:ask-3e03e875af",
+      "item_name": "価値投稿 ask-3e03e875af",
+      "kind": "ask-chitchat",
+      "slot": 0,
+      "posted_on": "2026-12-28",
+      "threads_post_ids": [
+        "18087302417349608"
+      ],
+      "reused": false
     },
     {
       "item_code": "value:ogiri-chihiro-rain",
