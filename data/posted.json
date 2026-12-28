@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T18:09:27+09:00",
+  "updated_at": "2026-12-28T21:05:56+09:00",
   "entries": [
     {
       "item_code": "value:ogiri-chihiro-night",
@@ -81,6 +81,17 @@
       "posted_on": "2026-12-28",
       "threads_post_ids": [
         "18114707464929991"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:ask-a6b3edb125",
+      "item_name": "価値投稿 ask-a6b3edb125",
+      "kind": "ask-chitchat",
+      "slot": 3,
+      "posted_on": "2026-12-28",
+      "threads_post_ids": [
+        "18134574061852009"
       ],
       "reused": false
     },
