@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T06:54:21+09:00",
+  "updated_at": "2026-12-29T08:13:28+09:00",
   "entries": [
     {
       "item_code": "netbaby:10028506",
@@ -39,6 +39,23 @@
         "18116202794227973"
       ],
       "reused": false
+    },
+    {
+      "item_code": "orange-baby:10040853",
+      "item_name": "【レビュー特典あり】 B型ベビーカー 軽量 コンパクト J is for Jeep アドベンチャー ジープ ベビーカー ベビーバギー ストローラー 折りたたみ 7カ月から3歳 5kg T-REX ティーレックス 【送料無料　北海道・沖縄・一部地域を除く】",
+      "genre_id": "200833",
+      "genre_label": "ベビーカー",
+      "slot": 9,
+      "posted_on": "2026-12-29",
+      "threads_post_ids": [
+        "18125067908103709",
+        "18103824374105851",
+        "17980546464177450"
+      ],
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00pqpln.x8u2b28c.g00pqpln.x8u2c13b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Forange-baby%2F4948327053a%2F&rafcid=wsc_i_ra_69a82a1e-78ce-480a-951c-bbb222e80ae5",
+      "rank": 29,
+      "pain_id": "stroller-gear",
+      "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/orange-baby/cabinet/imgrc0145004001.jpg?_ex=400x400"
     },
     {
       "item_code": "value:ogiri-chihiro-night",
