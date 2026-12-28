@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T16:05:15+09:00",
+  "updated_at": "2026-12-28T18:09:27+09:00",
   "entries": [
     {
       "item_code": "value:ogiri-chihiro-night",
@@ -70,6 +70,17 @@
       "posted_on": "2026-12-28",
       "threads_post_ids": [
         "17920142856657231"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:ogiri-karigurashi-tiny",
+      "item_name": "価値投稿 ogiri-karigurashi-tiny",
+      "kind": "ogiri",
+      "slot": 2,
+      "posted_on": "2026-12-28",
+      "threads_post_ids": [
+        "18114707464929991"
       ],
       "reused": false
     },
