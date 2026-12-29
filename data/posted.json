@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T01:52:29+09:00",
+  "updated_at": "2026-12-30T04:31:32+09:00",
   "entries": [
     {
       "item_code": "lifeinnovation430:10000059",
@@ -26,6 +26,17 @@
       "posted_on": "2026-12-30",
       "threads_post_ids": [
         "17947655820399655"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:struggle-point-baby",
+      "item_name": "価値投稿 struggle-point-baby",
+      "kind": "value",
+      "slot": 8,
+      "posted_on": "2026-12-30",
+      "threads_post_ids": [
+        "18046959302837276"
       ],
       "reused": false
     },
