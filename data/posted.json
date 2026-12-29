@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T04:31:32+09:00",
+  "updated_at": "2026-12-30T05:39:25+09:00",
   "entries": [
     {
       "item_code": "lifeinnovation430:10000059",
@@ -39,6 +39,23 @@
         "18046959302837276"
       ],
       "reused": false
+    },
+    {
+      "item_code": "yamabikoya:10000344",
+      "item_name": "【15％オフクーポン配布中】【楽天1位】(ケラッタ) ふわもこイブル スリーパー 冬 冬用 フリース 赤ちゃん 新生児 ベビー 横開き 上質フランネル 着る毛布 内側ガーゼで汗吸収 0歳 1歳 2歳 3歳 4歳 刺繍 チェリー レモン 雪 月 うさぎ 恐竜 チェック",
+      "genre_id": "100533",
+      "genre_label": "キッズ・ベビー・マタニティ",
+      "slot": 9,
+      "posted_on": "2026-12-30",
+      "threads_post_ids": [
+        "17972944416232456",
+        "18134893075870403",
+        "18107683097560374"
+      ],
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00t7v5n.x8u2bf3c.g00t7v5n.x8u2ccd6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamabikoya%2Fibul_winslp%2F&rafcid=wsc_i_ra_69a82a1e-78ce-480a-951c-bbb222e80ae5",
+      "rank": 29,
+      "pain_id": "baby-towel",
+      "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/yamabikoya/cabinet/discount_top/13458435/13828594/winslp_tscp15.jpg?_ex=400x400"
     },
     {
       "item_code": "netbaby:10028506",
