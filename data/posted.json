@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T05:39:25+09:00",
+  "updated_at": "2026-12-30T15:55:18+09:00",
   "entries": [
     {
       "item_code": "lifeinnovation430:10000059",
@@ -56,6 +56,17 @@
       "rank": 29,
       "pain_id": "baby-towel",
       "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/yamabikoya/cabinet/discount_top/13458435/13828594/winslp_tscp15.jpg?_ex=400x400"
+    },
+    {
+      "item_code": "value:struggle-point-baby",
+      "item_name": "価値投稿 struggle-point-baby",
+      "kind": "value",
+      "slot": 1,
+      "posted_on": "2026-12-30",
+      "threads_post_ids": [
+        "18158717791542604"
+      ],
+      "reused": false
     },
     {
       "item_code": "netbaby:10028506",
