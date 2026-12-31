@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T05:05:41+09:00",
+  "updated_at": "2026-12-31T15:57:49+09:00",
   "entries": [
     {
       "item_code": "value:ogiri-howl-calc",
@@ -39,6 +39,17 @@
       "rank": 9,
       "pain_id": "diapers",
       "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/netbaby/cabinet/536/406536.jpg?_ex=400x400"
+    },
+    {
+      "item_code": "value:struggle-delivery-baby",
+      "item_name": "価値投稿 struggle-delivery-baby",
+      "kind": "value",
+      "slot": 1,
+      "posted_on": "2026-12-31",
+      "threads_post_ids": [
+        "18152208397575312"
+      ],
+      "reused": false
     },
     {
       "item_code": "lifeinnovation430:10000059",
