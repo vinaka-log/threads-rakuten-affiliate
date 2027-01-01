@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T00:28:34+09:00",
+  "updated_at": "2027-01-02T01:59:18+09:00",
   "entries": [
     {
       "item_code": "netbaby:10053126",
@@ -17,6 +17,17 @@
       "rank": 25,
       "pain_id": "diapers",
       "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/netbaby/cabinet/828/406828.jpg?_ex=400x400"
+    },
+    {
+      "item_code": "value:ogiri-porco-cool",
+      "item_name": "価値投稿 ogiri-porco-cool",
+      "kind": "ogiri",
+      "slot": 6,
+      "posted_on": "2027-01-02",
+      "threads_post_ids": [
+        "18126133720962241"
+      ],
+      "reused": false
     },
     {
       "item_code": "value:ogiri-ponyo-bath",
