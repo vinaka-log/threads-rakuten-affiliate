@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T05:26:39+09:00",
+  "updated_at": "2027-01-01T12:32:06+09:00",
   "entries": [
     {
       "item_code": "value:ogiri-ponyo-bath",
@@ -50,6 +50,17 @@
       "rank": 29,
       "pain_id": "diapers",
       "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/netbaby/cabinet/312/402312.jpg?_ex=400x400"
+    },
+    {
+      "item_code": "value:ask-361a321af4",
+      "item_name": "価値投稿 ask-361a321af4",
+      "kind": "ask-chitchat",
+      "slot": 0,
+      "posted_on": "2027-01-01",
+      "threads_post_ids": [
+        "17944182111414969"
+      ],
+      "reused": false
     },
     {
       "item_code": "value:ogiri-howl-calc",
