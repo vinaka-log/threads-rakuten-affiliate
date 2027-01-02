@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T15:52:16+09:00",
+  "updated_at": "2027-01-02T17:42:42+09:00",
   "entries": [
     {
       "item_code": "netbaby:10053126",
@@ -48,6 +48,17 @@
       "posted_on": "2027-01-02",
       "threads_post_ids": [
         "18496692058119272"
+      ],
+      "reused": false
+    },
+    {
+      "item_code": "value:ogiri-howl-calc",
+      "item_name": "価値投稿 ogiri-howl-calc",
+      "kind": "ogiri",
+      "slot": 2,
+      "posted_on": "2027-01-02",
+      "threads_post_ids": [
+        "17915015733672287"
       ],
       "reused": false
     },
